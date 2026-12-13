@@ -10,6 +10,21 @@ Users can book, cancel, and manage their appointments without visiting the clini
 The system aims to improve healthcare access and reduce waiting time for patients.
 
 
+## Run locally
+
+Requires Node.js 20.19+ (or 22.12+) and npm.
+
+```sh
+cd doctor-appointment-react
+npm ci
+cp .env.example .env   # then fill in VITE_SUPABASE_URL and VITE_SUPABASE_ANON_KEY
+npm run dev
+```
+
+Open the address Vite prints (usually `http://localhost:5173`). The values come from your Supabase project under **Project Settings → API**. `.env` is git-ignored, so keys stay on your machine.
+
+Other commands: `npm run lint` and `npm run build`.
+
 ## `AI_LOG.md`
 
 Every time you update your project, please make a note of what you did in the `AI_LOG.md` file, according to the following template.
