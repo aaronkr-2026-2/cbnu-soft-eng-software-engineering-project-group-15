@@ -10,6 +10,35 @@ Users can book, cancel, and manage their appointments without visiting the clini
 The system aims to improve healthcare access and reduce waiting time for patients.
 
 
+## Run locally
+
+Install Node.js 22.12 or newer, then run these commands from the repository root.
+
+```sh
+cd doctor-appointment-react
+npm ci
+```
+
+Create `doctor-appointment-react/.env.local` with the URL and publishable key of
+a development Supabase project. A legacy `anon` key also works.
+
+```dotenv
+VITE_SUPABASE_URL=https://your-project-ref.supabase.co
+VITE_SUPABASE_ANON_KEY=your-publishable-key
+```
+
+The app uses Supabase to look up booked slots and save new appointments. Ask the
+project maintainers for access to a development project with the `appointments`
+table and its access policies already configured.
+
+From `doctor-appointment-react`, start the development server.
+
+```sh
+npm run dev
+```
+
+Open the local URL printed by Vite. Restart the server after editing `.env.local`.
+
 ## `AI_LOG.md`
 
 Every time you update your project, please make a note of what you did in the `AI_LOG.md` file, according to the following template.
